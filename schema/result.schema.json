@@ -66,19 +66,63 @@
                      "description": "Short recommendation or failure explanation that quotes the computed metrics." }
   },
   "allOf": [
-    { "if": { "properties": { "status": { "const": "ok" } } },
-      "then": { "properties": { "routes": { "minItems": 3, "maxItems": 3 }, "recommended_route_id": { "type": "string" } } } },
-    { "if": { "properties": { "status": { "const": "partial" } } },
-      "then": { "required": ["shortfall"], "properties": { "routes": { "minItems": 1, "maxItems": 2 }, "recommended_route_id": { "type": "string" } } } },
-    { "if": { "properties": { "status": { "const": "infeasible" } } },
-      "then": { "required": ["shortfall"], "properties": { "routes": { "maxItems": 0 }, "recommended_route_id": { "type": "null" },
-                "shortfall": { "properties": { "kind": { "const": "proven" } } } } } },
-    { "if": { "properties": { "status": { "const": "not_found" } } },
-      "then": { "required": ["shortfall"], "properties": { "routes": { "maxItems": 0 }, "recommended_route_id": { "type": "null" },
-                "shortfall": { "properties": { "kind": { "const": "budget_exhausted" } } } } },
-    { "if": { "properties": { "status": { "const": "error" } } },
-      "then": { "required": ["error"], "properties": { "routes": { "maxItems": 0 }, "recommended_route_id": { "type": "null" } } },
-      "else": { "properties": { "constraints_applied": { "type": "object" }, "preference": { "enum": ["shortest", "clearance"] } } }
+    {
+      "if": { "properties": { "status": { "const": "ok" } } },
+      "then": {
+        "properties": {
+          "routes": { "minItems": 3, "maxItems": 3 },
+          "recommended_route_id": { "type": "string" }
+        }
+      }
+    },
+    {
+      "if": { "properties": { "status": { "const": "partial" } } },
+      "then": {
+        "required": ["shortfall"],
+        "properties": {
+          "routes": { "minItems": 1, "maxItems": 2 },
+          "recommended_route_id": { "type": "string" }
+        }
+      }
+    },
+    {
+      "if": { "properties": { "status": { "const": "infeasible" } } },
+      "then": {
+        "required": ["shortfall"],
+        "properties": {
+          "routes": { "maxItems": 0 },
+          "recommended_route_id": { "type": "null" },
+          "shortfall": { "properties": { "kind": { "const": "proven" } } }
+        }
+      }
+    },
+    {
+      "if": { "properties": { "status": { "const": "not_found" } } },
+      "then": {
+        "required": ["shortfall"],
+        "properties": {
+          "routes": { "maxItems": 0 },
+          "recommended_route_id": { "type": "null" },
+          "shortfall": { "properties": { "kind": { "const": "budget_exhausted" } } }
+        }
+      }
+    },
+    {
+      "if": { "properties": { "status": { "const": "error" } } },
+      "then": {
+        "required": ["error"],
+        "properties": {
+          "routes": { "maxItems": 0 },
+          "recommended_route_id": { "type": "null" }
+        }
+      },
+      "else": {
+        "properties": {
+          "constraints_applied": { "type": "object" },
+          "preference": { "enum": ["shortest", "clearance"] }
+        }
+      }
+    }
   ],
   "$defs": {
     "point": { "type": "array", "items": { "type": "number" }, "minItems": 3, "maxItems": 3 },
