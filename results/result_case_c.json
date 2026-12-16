@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0",
+  "scene_id": "C",
+  "request": "Find three routes and recommend the shortest.",
+  "status": "infeasible",
+  "preference": "shortest",
+  "constraints_applied": {
+    "start": [
+      1.0,
+      5.0,
+      2.0
+    ],
+    "goal": [
+      9.0,
+      5.0,
+      2.0
+    ],
+    "max_altitude": 9.0,
+    "max_distance": 30.0,
+    "clearance": 0.5,
+    "obstacle_ids": [
+      "wall"
+    ]
+  },
+  "routes": [],
+  "recommended_route_id": null,
+  "attempts": 0,
+  "max_attempts": 12,
+  "explanation": "No valid route found (WALL_SEPARATES_START_GOAL): Obstacle wall spans the bounded navigable cross-section and completely separates start from goal.",
+  "shortfall": {
+    "kind": "proven",
+    "code": "WALL_SEPARATES_START_GOAL",
+    "reason": "Obstacle wall spans the bounded navigable cross-section and completely separates start from goal."
+  },
+  "trace": [
+    {
+      "step": 0,
+      "tool": "interpret_request (deterministic)",
+      "summary": "Extracted overrides -> obstacles=['wall'], preference=shortest, max_altitude=9.0, max_distance=30.0, clearance=0.5."
+    },
+    {
+      "step": 1,
+      "tool": "validate_start_goal",
+      "summary": "Start and goal points satisfy bounds, altitude, and obstacle clearance."
+    },
+    {
+      "step": 2,
+      "tool": "prove_infeasibility",
+      "summary": "Proven infeasible: obstacle(s) wall span the full navigable cross-section between start and goal."
+    },
+    {
+      "step": 3,
+      "tool": "validate_result_schema",
+      "summary": "Output validated against schema/result.schema.json."
+    }
+  ]
+}

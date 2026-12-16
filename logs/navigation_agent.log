@@ -1,0 +1,58 @@
+2026-12-16T15:27:54Z [INFO] scene=A provider=deterministic pref=shortest max_alt=9.0 max_dist=30.0 clearance=0.5 request='Find three routes and recommend the shortest.'
+2026-12-16T15:27:54Z [INFO] scene=A status=ok routes=3 attempts=4 schema_valid=True
+2026-12-16T15:27:54Z [INFO] scene=B provider=deterministic pref=shortest max_alt=4.0 max_dist=30.0 clearance=0.5 request='Find three routes and recommend the shortest.'
+2026-12-16T15:27:56Z [INFO] scene=B status=partial routes=2 attempts=12 schema_valid=True
+2026-12-16T15:27:56Z [INFO] scene=C provider=deterministic pref=shortest max_alt=9.0 max_dist=30.0 clearance=0.5 request='Find three routes and recommend the shortest.'
+2026-12-16T15:27:56Z [INFO] scene=C status=infeasible routes=0 attempts=1 schema_valid=True
+2026-12-16T15:43:45Z [INFO] scene=A obstacles=['O1'] provider=deterministic pref=shortest max_alt=9.0 max_dist=30.0 clearance=0.5 request='Find three routes for Case A and recommend the shortest.'
+2026-12-16T15:43:45Z [INFO] scene=A status=ok routes=3 attempts=4 schema_valid=True
+2026-12-16T15:43:46Z [INFO] scene=A obstacles=['O1', 'O2'] provider=deterministic pref=shortest max_alt=4.0 max_dist=30.0 clearance=0.5 request='Use Case B obstacles and limit altitude to 4 metres.'
+2026-12-16T15:43:47Z [INFO] scene=A status=partial routes=2 attempts=12 schema_valid=True
+2026-12-16T15:43:47Z [INFO] scene=A obstacles=['O1', 'O2'] provider=deterministic pref=clearance max_alt=4.0 max_dist=30.0 clearance=0.5 request='Now find the route with the greatest clearance among feasible routes.'
+2026-12-16T15:43:49Z [INFO] scene=A status=partial routes=2 attempts=12 schema_valid=True
+2026-12-16T15:49:24Z [INFO] scene=B obstacles=['O1', 'O2'] provider=deterministic pref=shortest max_alt=4.0 max_dist=30.0 clearance=0.5 request='Find three routes and recommend the shortest.'
+2026-12-16T15:49:24Z [INFO] scene=B status=ok routes=3 attempts=4 schema_valid=True
+2026-12-16T15:49:29Z [INFO] scene=B obstacles=['O1', 'O2'] provider=deterministic pref=shortest max_alt=4.0 max_dist=30.0 clearance=0.5 request='Find three routes and recommend the shortest.'
+2026-12-16T15:49:30Z [INFO] scene=B status=ok routes=3 attempts=4 schema_valid=True
+2026-12-16T15:53:24Z [INFO] scene=A obstacles=['O1'] provider=deterministic pref=shortest max_alt=9.0 max_dist=30.0 clearance=0.5 request='Find three routes and recommend the shortest.'
+2026-12-16T15:53:25Z [INFO] scene=A status=ok routes=3 attempts=4 schema_valid=True
+2026-12-16T15:53:25Z [INFO] scene=B obstacles=['O1', 'O2'] provider=deterministic pref=shortest max_alt=4.0 max_dist=30.0 clearance=0.5 request='Find three routes and recommend the shortest.'
+2026-12-16T15:53:25Z [INFO] scene=B status=ok routes=3 attempts=4 schema_valid=True
+2026-12-16T15:53:25Z [INFO] scene=C obstacles=['wall'] provider=deterministic pref=shortest max_alt=9.0 max_dist=30.0 clearance=0.5 request='Find three routes and recommend the shortest.'
+2026-12-16T15:53:25Z [INFO] scene=C status=infeasible routes=0 attempts=0 schema_valid=True
+2026-12-16T15:57:34Z [INFO] scene=A obstacles=['O1'] provider=deterministic pref=shortest max_alt=9.0 max_dist=30.0 clearance=0.5 request='Find three routes for Case A and recommend the shortest.'
+2026-12-16T15:57:34Z [INFO] scene=A status=ok routes=3 attempts=4 schema_valid=True
+2026-12-16T15:57:34Z [INFO] scene=A obstacles=['O1', 'O2'] provider=deterministic pref=shortest max_alt=4.0 max_dist=30.0 clearance=0.5 request='Use Case B obstacles and limit altitude to 4 metres.'
+2026-12-16T15:57:35Z [INFO] scene=A status=ok routes=3 attempts=4 schema_valid=True
+2026-12-16T15:57:35Z [INFO] scene=A obstacles=['O1', 'O2'] provider=deterministic pref=clearance max_alt=4.0 max_dist=30.0 clearance=0.5 request='Now find the route with the greatest clearance among feasible routes.'
+2026-12-16T15:57:35Z [INFO] scene=A status=ok routes=3 attempts=4 schema_valid=True
+2026-12-16T15:57:35Z [INFO] scene=C obstacles=['wall'] provider=deterministic pref=shortest max_alt=9.0 max_dist=30.0 clearance=0.5 request='Find three routes and recommend the shortest.'
+2026-12-16T15:57:35Z [INFO] scene=C status=infeasible routes=0 attempts=0 schema_valid=True
+2026-12-16T15:58:26Z [INFO] scene=A obstacles=['O1'] provider=deterministic pref=shortest max_alt=9.0 max_dist=30.0 clearance=0.5 request='Find three routes and recommend the shortest.'
+2026-12-16T15:58:27Z [INFO] scene=A status=ok routes=3 attempts=4 schema_valid=True
+2026-12-16T15:58:27Z [INFO] scene=B obstacles=['O1', 'O2'] provider=deterministic pref=shortest max_alt=4.0 max_dist=30.0 clearance=0.5 request='Find three routes and recommend the shortest.'
+2026-12-16T15:58:27Z [INFO] scene=B status=ok routes=3 attempts=4 schema_valid=True
+2026-12-16T15:58:27Z [INFO] scene=C obstacles=['wall'] provider=deterministic pref=shortest max_alt=9.0 max_dist=30.0 clearance=0.5 request='Find three routes and recommend the shortest.'
+2026-12-16T15:58:27Z [INFO] scene=C status=infeasible routes=0 attempts=0 schema_valid=True
+2026-12-16T16:04:44Z [INFO] scene=A obstacles=['O1'] provider=deterministic pref=shortest max_alt=9.0 max_dist=30.0 clearance=0.5 request='Find three routes and recommend the shortest.'
+2026-12-16T16:04:44Z [INFO] scene=A status=ok routes=3 attempts=4 schema_valid=True
+2026-12-16T16:04:44Z [INFO] scene=B obstacles=['O1', 'O2'] provider=deterministic pref=shortest max_alt=4.0 max_dist=30.0 clearance=0.5 request='Find three routes and recommend the shortest.'
+2026-12-16T16:04:45Z [INFO] scene=B status=ok routes=3 attempts=4 schema_valid=True
+2026-12-16T16:04:45Z [INFO] scene=C obstacles=['wall'] provider=deterministic pref=shortest max_alt=9.0 max_dist=30.0 clearance=0.5 request='Find three routes and recommend the shortest.'
+2026-12-16T16:04:45Z [INFO] scene=C status=infeasible routes=0 attempts=0 schema_valid=True
+2026-12-16T16:27:13Z [INFO] scene=A obstacles=['O1'] provider=openai pref=shortest max_alt=9.0 max_dist=30.0 clearance=0.5 request='Find three routes and recommend the shortest.'
+2026-12-16T16:27:14Z [INFO] scene=A status=ok routes=3 attempts=4 schema_valid=True
+2026-12-16T16:27:37Z [INFO] scene=A obstacles=['O1'] provider=deterministic pref=shortest max_alt=9.0 max_dist=30.0 clearance=0.5 request='Find three routes and recommend the shortest.'
+2026-12-16T16:27:38Z [INFO] scene=A status=ok routes=3 attempts=4 schema_valid=True
+2026-12-16T16:27:38Z [INFO] scene=B obstacles=['O1', 'O2'] provider=deterministic pref=shortest max_alt=4.0 max_dist=30.0 clearance=0.5 request='Find three routes and recommend the shortest.'
+2026-12-16T16:27:38Z [INFO] scene=B status=ok routes=3 attempts=4 schema_valid=True
+2026-12-16T16:27:38Z [INFO] scene=C obstacles=['wall'] provider=deterministic pref=shortest max_alt=9.0 max_dist=30.0 clearance=0.5 request='Find three routes and recommend the shortest.'
+2026-12-16T16:27:38Z [INFO] scene=C status=infeasible routes=0 attempts=0 schema_valid=True
+2026-12-16T16:30:35Z [INFO] scene=A obstacles=['O1'] provider=deterministic pref=shortest max_alt=9.0 max_dist=30.0 clearance=0.5 request='Find three routes and recommend the shortest.'
+2026-12-16T16:30:35Z [INFO] scene=A status=ok routes=3 attempts=4 schema_valid=True
+2026-12-16T16:30:35Z [INFO] scene=B obstacles=['O1', 'O2'] provider=deterministic pref=shortest max_alt=4.0 max_dist=30.0 clearance=0.5 request='Find three routes and recommend the shortest.'
+2026-12-16T16:30:35Z [INFO] scene=B status=ok routes=3 attempts=4 schema_valid=True
+2026-12-16T16:30:35Z [INFO] scene=C obstacles=['wall'] provider=deterministic pref=shortest max_alt=9.0 max_dist=30.0 clearance=0.5 request='Find three routes and recommend the shortest.'
+2026-12-16T16:30:35Z [INFO] scene=C status=infeasible routes=0 attempts=0 schema_valid=True
+2026-12-16T16:43:46Z [INFO] scene=A obstacles=['O1'] provider=deterministic pref=shortest max_alt=9.0 max_dist=30.0 clearance=0.5 request='Find three routes and recommend the shortest.'
+2026-12-16T16:43:46Z [INFO] scene=A status=ok routes=3 attempts=4 schema_valid=True

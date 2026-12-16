@@ -1,0 +1,8 @@
+{
+  "name": "VAVETEK 3D Navigation Agent",
+  "description": "Plan, validate, rank, and visualize 3D drone navigation routes in bounded scenes with deterministic geometry tools and schema-verified JSON output.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

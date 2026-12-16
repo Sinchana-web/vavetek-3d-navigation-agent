@@ -1,0 +1,209 @@
+{
+  "schema_version": "1.0",
+  "scene_id": "A",
+  "request": "Find three routes and recommend the shortest.",
+  "status": "ok",
+  "preference": "shortest",
+  "constraints_applied": {
+    "start": [
+      1.0,
+      5.0,
+      2.0
+    ],
+    "goal": [
+      9.0,
+      5.0,
+      2.0
+    ],
+    "max_altitude": 9.0,
+    "max_distance": 30.0,
+    "clearance": 0.5,
+    "obstacle_ids": [
+      "O1"
+    ]
+  },
+  "routes": [
+    {
+      "id": "R1",
+      "rank": 1,
+      "waypoints": [
+        [
+          1.0,
+          5.0,
+          2.0
+        ],
+        [
+          3.5,
+          2.5,
+          2.0
+        ],
+        [
+          6.471,
+          2.5,
+          2.0
+        ],
+        [
+          9.0,
+          5.0,
+          2.0
+        ]
+      ],
+      "length_m": 10.063,
+      "min_clearance_m": 0.5,
+      "validation": {
+        "status": "valid",
+        "checks": {
+          "obstacle_clearance": true,
+          "bounds": true,
+          "altitude": true,
+          "distance": true
+        }
+      }
+    },
+    {
+      "id": "R2",
+      "rank": 2,
+      "waypoints": [
+        [
+          1.0,
+          5.0,
+          2.0
+        ],
+        [
+          3.5,
+          7.5,
+          2.0
+        ],
+        [
+          6.471,
+          7.5,
+          2.0
+        ],
+        [
+          9.0,
+          5.0,
+          2.0
+        ]
+      ],
+      "length_m": 10.063,
+      "min_clearance_m": 0.5,
+      "validation": {
+        "status": "valid",
+        "checks": {
+          "obstacle_clearance": true,
+          "bounds": true,
+          "altitude": true,
+          "distance": true
+        }
+      }
+    },
+    {
+      "id": "R3",
+      "rank": 3,
+      "waypoints": [
+        [
+          1.0,
+          5.0,
+          2.0
+        ],
+        [
+          3.5,
+          5.0,
+          5.5
+        ],
+        [
+          6.471,
+          5.0,
+          5.5
+        ],
+        [
+          9.0,
+          5.0,
+          2.0
+        ]
+      ],
+      "length_m": 11.59,
+      "min_clearance_m": 0.5,
+      "validation": {
+        "status": "valid",
+        "checks": {
+          "obstacle_clearance": true,
+          "bounds": true,
+          "altitude": true,
+          "distance": true
+        }
+      }
+    }
+  ],
+  "recommended_route_id": "R1",
+  "attempts": 4,
+  "max_attempts": 12,
+  "explanation": "R1 is recommended out of 3 distinct valid routes for shortest length (10.063 m, minimum clearance 0.5 m). Rejected 1 invalid candidate(s) (e.g. X1 failed obstacle_clearance).",
+  "rejected_routes": [
+    {
+      "id": "X1",
+      "waypoints": [
+        [
+          1.0,
+          5.0,
+          2.0
+        ],
+        [
+          9.0,
+          5.0,
+          2.0
+        ]
+      ],
+      "failed_checks": [
+        "obstacle_clearance"
+      ]
+    }
+  ],
+  "trace": [
+    {
+      "step": 0,
+      "tool": "interpret_request (deterministic)",
+      "summary": "Extracted overrides -> obstacles=['O1'], preference=shortest, max_altitude=9.0, max_distance=30.0, clearance=0.5."
+    },
+    {
+      "step": 1,
+      "tool": "validate_start_goal",
+      "summary": "Start and goal points satisfy bounds, altitude, and obstacle clearance."
+    },
+    {
+      "step": 2,
+      "tool": "build_3d_visibility_grid",
+      "summary": "Constructed 23x23x20 (10580 nodes) adaptive 3D graph within z <= 9.0 m."
+    },
+    {
+      "step": 3,
+      "tool": "plan_and_validate_route",
+      "summary": "Attempt 1 (direct_line): Rejected (obstacle_clearance, length=8.0 m, waypoints=2)."
+    },
+    {
+      "step": 4,
+      "tool": "plan_and_validate_route",
+      "summary": "Attempt 2 (shortest_astar): Accepted distinct valid route (10.063 m, min_clearance=0.5 m)."
+    },
+    {
+      "step": 5,
+      "tool": "plan_and_validate_route",
+      "summary": "Attempt 3 (corridor_block_1_6): Accepted distinct valid route (10.063 m, min_clearance=0.5 m)."
+    },
+    {
+      "step": 6,
+      "tool": "plan_and_validate_route",
+      "summary": "Attempt 4 (corridor_block_2_1): Accepted distinct valid route (11.59 m, min_clearance=0.5 m)."
+    },
+    {
+      "step": 7,
+      "tool": "rank_routes",
+      "summary": "Ranked 3 distinct valid route(s) by preference=\"shortest\" (top: R1 at 10.063 m, clearance 0.5 m)."
+    },
+    {
+      "step": 8,
+      "tool": "validate_result_schema",
+      "summary": "Output validated against schema/result.schema.json."
+    }
+  ]
+}
